@@ -1,4 +1,4 @@
-package entities;
+package com.example.demo.entities;
 
 import java.math.BigDecimal;
 import java.util.List;

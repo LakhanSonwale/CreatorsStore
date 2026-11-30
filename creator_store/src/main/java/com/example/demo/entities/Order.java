@@ -1,4 +1,4 @@
-package entities;
+package com.example.demo.entities;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -37,7 +37,7 @@ public class Order {
 	@Column(name = "total_price", nullable = false)
 	private BigDecimal totalPrice;
 	
-	@OneToMany(mappedBy = "orders")
+	@OneToMany(mappedBy = "order")
 	private List<OrderItem> orderItems;
 	
 	@Column(name = "created_at")

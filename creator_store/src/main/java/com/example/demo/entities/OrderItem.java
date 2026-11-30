@@ -1,4 +1,4 @@
-package entities;
+package com.example.demo.entities;
 
 import java.math.BigDecimal;
 
@@ -40,3 +40,5 @@ public class OrderItem {
 	private Product product;
 	
 }
+
+
